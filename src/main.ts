@@ -76,7 +76,7 @@ canvas.addEventListener('click', (e) => {
     render();
 
     if (win) {
-      setTimeout(() => alert(`${game.getCurrentPlayer() === 1 ? '白方' : '黑方'}获胜！`), 100);
+      setTimeout(() => alert(`${game.getCurrentPlayer() === 1 ? '黑方' : '白方'}获胜！`), 100);
     }
   }
 });
